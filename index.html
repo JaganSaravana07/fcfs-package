@@ -99,9 +99,11 @@ h1,h2,h3{font-family:var(--ff-head);color:var(--ink);letter-spacing:-.02em;line-
 .seats i{aspect-ratio:1/1;border-radius:7px;background:var(--brand-mist);border:1.5px solid var(--brand-pale);position:relative}
 .seats i.taken{background:var(--navy);border-color:var(--navy)}
 .seats i.taken::after{content:"";position:absolute;inset:30%;border-radius:50%;background:var(--gold-2)}
-.slots-note{display:flex;gap:6px;align-items:center;font-size:.78rem;color:var(--muted);margin-top:10px}
-.slots-note i{display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--navy)}
-.slots-note i.f{background:var(--brand-mist);border:1.5px solid var(--brand-pale);margin-left:10px}
+.slots-note{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin:12px 0 0;padding:0;font-size:.8rem;line-height:1;color:var(--muted)}
+.slots-note .key{display:inline-flex;align-items:center;gap:8px;line-height:1}
+.slots-note .sw{position:relative;display:block;flex:0 0 auto;box-sizing:border-box;width:16px;height:16px;margin:0;border-radius:5px;background:var(--brand-mist);border:1.5px solid var(--brand-pale)}
+.slots-note .sw.b{background:var(--navy);border-color:var(--navy)}
+.slots-note .sw.b::after{content:"";position:absolute;inset:4px;border-radius:50%;background:var(--gold-2)}
 
 /* form card */
 .form-card{background:#fff;border-radius:28px;box-shadow:var(--sh-lg);padding:28px 28px 24px;color:var(--body);position:relative}
@@ -498,7 +500,7 @@ h1,h2,h3{font-family:var(--ff-head);color:var(--ink);letter-spacing:-.02em;line-
           <div class="slots-top"><b><em data-slots-left>20</em> of <span data-slots-total>20</span> slots left</b><span data-slots-valid>Valid till 31 January 2027</span></div>
           <p class="slots-honest"><span><b data-slots-booked>0</b> booked</span><span>Updated <b data-slots-updated>28 Dec 2026, 11:00 AM</b></span></p>
           <div class="seats" data-seats aria-hidden="true"></div>
-          <p class="slots-note"><i></i>Booked <i class="f"></i>Available</p>
+          <p class="slots-note"><span class="key"><span class="sw b" aria-hidden="true"></span>Booked</span><span class="key"><span class="sw" aria-hidden="true"></span>Available</span></p>
           <p class="slots-why">We update this count by hand after each confirmed booking. It never resets.</p>
         </div>
         <form id="leadForm" novalidate>
