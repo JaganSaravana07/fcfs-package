@@ -386,7 +386,6 @@ h1,h2,h3{font-family:var(--ff-head);color:var(--ink);letter-spacing:-.02em;line-
 .ty-clinic h3{font-size:1.2rem;font-weight:800;margin:2px 0 4px}
 .ty-clinic address{font-style:normal;font-size:.93rem;max-width:460px}
 .ty-clinic .btn{height:50px}
-.ty-back{display:block;margin:30px auto 0;border:0;background:none;color:var(--brand-dark);font-family:var(--ff-head);font-weight:700;font-size:.92rem;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:760px){
   .ty-hero{padding:36px 0 110px}
   .ty-card{padding:20px 18px;border-radius:20px}
@@ -794,7 +793,6 @@ h1,h2,h3{font-family:var(--ff-head);color:var(--ink);letter-spacing:-.02em;line-
         <a class="btn btn-line" id="clCall" href="tel:+919384838505"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 1.27h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.93a16 16 0 0 0 6.06 6.06l1.02-1.02a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7a2 2 0 0 1 1.72 2.04z"/></svg><span id="clCallTxt">Call +91 93848 38505</span></a>
       </div>
     </div>
-    <button type="button" class="ty-back" id="tyBack">Back to the offer page</button>
   </div>
 </section>
 
@@ -1126,10 +1124,6 @@ h1,h2,h3{font-family:var(--ff-head);color:var(--ink);letter-spacing:-.02em;line-
   }
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   var PAGE_TITLE = document.title;
-  $('tyBack').addEventListener('click', function () {
-    if (history.state && history.state.ty) history.back();
-    else { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} showOffer(); }
-  });
   window.addEventListener('popstate', function () {
     if (location.hash === '#thank-you') { var i = null; try { i = JSON.parse(sessionStorage.getItem('maynee_lhr_lead')); } catch (e) {} if (i) showThanks(i, false); }
     else showOffer();
