@@ -530,14 +530,7 @@ h1,h2,h3{font-family:var(--ff-head);color:var(--ink);letter-spacing:-.02em;line-
           <div class="f" id="w-name"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" maxlength="60" placeholder="Your name"><p class="err">Please enter your name.</p></div>
           <div class="f" id="w-phone"><label for="phone">Mobile number</label><div class="tel"><span>+91</span><input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="14" placeholder="10-digit mobile" aria-describedby="phoneErr"><b class="tel-ok" aria-hidden="true"></b></div><p class="err" id="phoneErr">Enter a valid 10-digit mobile number.</p></div>
           <div class="two">
-            <div class="f" id="w-clinic"><label for="clinic">Preferred clinic</label>
-              <select id="clinic" name="clinic" class="empty">
-                <option value="" selected disabled>Select clinic</option>
-                <optgroup label="Chennai"><option value="porur">Porur</option><option value="nungambakkam">Nungambakkam</option><option value="velachery">Velachery</option><option value="omr">OMR – Sholinganallur</option><option value="ambattur">Ambattur</option></optgroup>
-                <optgroup label="Coimbatore"><option value="coimbatore">Peelamedu</option></optgroup>
-                <optgroup label="Trichy"><option value="trichy">Woraiyur</option></optgroup>
-                <optgroup label="Madurai"><option value="madurai">K.K. Nagar</option></optgroup>
-              </select><p class="err">Please choose a clinic.</p></div>
+            <div class="f" id="w-loc"><label for="loc">Your location</label><input id="loc" name="location" autocomplete="address-level2" maxlength="60" placeholder="Area, city (e.g. Porur, Chennai)"><p class="err">Please enter your area and city.</p></div>
             <div class="f"><label for="calltime">Best time to call <i>(optional)</i></label>
               <select id="calltime" name="calltime" class="empty"><option value="" selected>Any time</option><option>Morning (10 AM – 12 PM)</option><option>Afternoon (12 PM – 4 PM)</option><option>Evening (4 PM – 8 PM)</option></select></div>
           </div>
@@ -563,7 +556,7 @@ h1,h2,h3{font-family:var(--ff-head);color:var(--ink);letter-spacing:-.02em;line-
         <button type="button" class="btn btn-gold" id="bookedView">View My Booking</button>
         <a class="btn btn-wa" id="bookedWa" href="https://wa.me/918680868008" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.48.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47a9.4 9.4 0 0 1 6.7 2.78 9.4 9.4 0 0 1 2.77 6.7c0 5.23-4.25 9.47-9.47 9.47zm8.06-17.53A11.33 11.33 0 0 0 12.05.63C5.77.63.66 5.74.66 12.02c0 2 .52 3.97 1.52 5.7L.56 23.62l6.03-1.58a11.36 11.36 0 0 0 5.45 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.33-8.05z"/></svg>WhatsApp Us</a>
         <a class="btn btn-line" id="bookedCall" href="tel:+919384838505"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 1.27h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.93a16 16 0 0 0 6.06 6.06l1.02-1.02a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7a2 2 0 0 1 1.72 2.04z"/></svg><span id="bookedCallTxt">Call Maynee</span></a>
-        <p class="booked-note">To change your clinic or details, message us on WhatsApp with your reference.</p>
+        <p class="booked-note">To change your details, message us on WhatsApp with your reference.</p>
       </div>
     </div>
   </div>
@@ -614,7 +607,7 @@ h1,h2,h3{font-family:var(--ff-head);color:var(--ink);letter-spacing:-.02em;line-
       </aside>
     </div>
     <ol class="steps">
-      <li><h3>Book Online</h3><p>Fill in the short form with your name, number and clinic.</p></li>
+      <li><h3>Book Online</h3><p>Fill in the short form with your name, number and location.</p></li>
       <li><h3>We Call To Confirm</h3><p>Slots are confirmed in the order requests arrive.</p></li>
       <li><h3>Consultation &amp; Patch Test</h3><p>Visit your clinic for an assessment and patch test.</p></li>
       <li><h3>Start Your Sessions</h3><p>Your 6 full body sessions, 4 to 6 weeks apart, then a year of complimentary maintenance.</p></li>
@@ -791,7 +784,7 @@ h1,h2,h3{font-family:var(--ff-head);color:var(--ink);letter-spacing:-.02em;line-
       <div class="ty-grid">
         <div class="ty-item"><small>Offer</small><b>New Year, New Me<br>Full Body LHR, 6 sessions</b></div>
         <div class="ty-item"><small>Offer price</small><b>&#8377;49,999 <s>&#8377;89,999</s><br>6 sessions + 1 year maintenance</b></div>
-        <div class="ty-item"><small>Your clinic</small><b id="tyClinic">Maynee</b></div>
+        <div class="ty-item"><small>Your location</small><b id="tyClinic">&ndash;</b></div>
       </div>
       <div class="ty-actions">
         <a class="btn btn-wa" id="tyWa" href="https://wa.me/918680868008" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.48.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47a9.4 9.4 0 0 1 6.7 2.78 9.4 9.4 0 0 1 2.77 6.7c0 5.23-4.25 9.47-9.47 9.47zm8.06-17.53A11.33 11.33 0 0 0 12.05.63C5.77.63.66 5.74.66 12.02c0 2 .52 3.97 1.52 5.7L.56 23.62l6.03-1.58a11.36 11.36 0 0 0 5.45 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.33-8.05z"/></svg>Message Us On WhatsApp</a>
@@ -820,9 +813,9 @@ h1,h2,h3{font-family:var(--ff-head);color:var(--ink);letter-spacing:-.02em;line-
     </div>
 
     <div class="ty-sec">
-      <h2>Your Clinic</h2>
+      <h2>Your Nearest Clinic</h2>
       <div class="ty-card ty-clinic">
-        <div><small id="clCity">Maynee Skin, Hair &amp; Slimming Clinic</small><h3 id="clName">Maynee</h3><address id="clAddr">8 clinics across Chennai, Coimbatore, Trichy and Madurai.</address></div>
+        <div><small id="clCity">Maynee Skin, Hair &amp; Slimming Clinic</small><h3 id="clName">8 clinics in Tamil Nadu</h3><address id="clAddr">Chennai, Coimbatore, Trichy and Madurai. On your call, our team will suggest the Maynee clinic nearest to you.</address></div>
         <a class="btn btn-line" id="clCall" href="tel:+919384838505"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 1.27h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.93a16 16 0 0 0 6.06 6.06l1.02-1.02a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7a2 2 0 0 1 1.72 2.04z"/></svg><span id="clCallTxt">Call +91 93848 38505</span></a>
       </div>
     </div>
@@ -1056,19 +1049,17 @@ h1,h2,h3{font-family:var(--ff-head);color:var(--ink);letter-spacing:-.02em;line-
     return v && v.ref ? v : null;
   }
   function setBooked(info) {
-    var keep = { ref: info.ref, name: info.name, clinicKey: info.clinicKey, waitlist: !!info.waitlist, repeat: !!info.repeat };
+    var keep = { ref: info.ref, name: info.name, location: info.location || '', waitlist: !!info.waitlist, repeat: !!info.repeat };
     try { localStorage.setItem(BOOKED_KEY, JSON.stringify(keep)); } catch (e) {}
     try { document.cookie = BOOKED_KEY + '=' + encodeURIComponent(JSON.stringify(keep)) + '; max-age=31536000; path=/; SameSite=Lax'; } catch (e) {}
     try { sessionStorage.setItem('maynee_lhr_lead', JSON.stringify(keep)); } catch (e) {}
   }
   function lockForm(info, byPhone) {
-    var c = CLINICS.filter(function (x) { return x[0] === info.clinicKey; })[0];
     $('bookedTitle').textContent = byPhone ? 'This Number Has Already Booked' : 'You Have Already Booked';
     $('bookedText').textContent = byPhone
       ? 'This mobile number has already been used to book the New Year, New Me offer. Each person can book only once, and our team will call you on this number.'
       : 'You have already sent your details for the New Year, New Me offer. Each person can book only once, and our team will call you to confirm your slot.';
     $('bookedRef').textContent = info.ref || ''; $('bookedRefWrap').hidden = !info.ref;
-    if (c) { $('bookedCall').href = 'tel:' + c[4]; $('bookedCallTxt').textContent = 'Call Maynee ' + c[1]; }
     $('bookedWa').href = 'https://wa.me/' + OFFER.WHATSAPP + '?text=' + encodeURIComponent('Hi Maynee, I have booked the New Year, New Me Full Body LHR offer.' + (info.ref ? '\nReference: ' + info.ref : '') + '\nI would like to check my booking.');
     $('bookedView').hidden = !!byPhone;
     $('formBody').hidden = true; $('closed').hidden = true; $('booked').hidden = false;
@@ -1077,9 +1068,10 @@ h1,h2,h3{font-family:var(--ff-head);color:var(--ink);letter-spacing:-.02em;line-
   $('bookedView').addEventListener('click', function () { var b = getBooked(); if (b) showThanks(b, false); });
 
   /* ---------- lead form: phone check, save to Google Sheet, then thank-you page ---------- */
-  var form = $('leadForm'), phone = $('phone'), clinic = $('clinic');
+  var form = $('leadForm'), phone = $('phone'), loc = $('loc');
 
   // Returns '' when the number looks real, otherwise the message to show.
+  function locOk(v) { v = String(v || '').trim(); return v.length >= 3 && /[a-zA-Z\u0B80-\u0BFF]/.test(v); }
   function phoneProblem(mob) {
     if (mob.length !== 10) return 'Enter all 10 digits of your mobile number.';
     if (!/^[6-9]/.test(mob)) return 'Indian mobile numbers start with 6, 7, 8 or 9.';
@@ -1099,7 +1091,7 @@ h1,h2,h3{font-family:var(--ff-head);color:var(--ink);letter-spacing:-.02em;line-
   }
   function cleanPhone(v) { var d = String(v).replace(/\D/g, ''); if (d.length > 10) d = d.replace(/^(91|0)/, ''); return d.slice(0, 10); }
 
-  [clinic, $('calltime')].forEach(function (s) { s.addEventListener('change', function () { s.classList.toggle('empty', !s.value); }); });
+  [$('calltime')].forEach(function (s) { s.addEventListener('change', function () { s.classList.toggle('empty', !s.value); }); });
   phone.addEventListener('input', function () {
     var d = cleanPhone(phone.value); phone.value = d;
     var w = $('w-phone'), p = d.length === 10 ? phoneProblem(d) : 'x';
@@ -1111,7 +1103,7 @@ h1,h2,h3{font-family:var(--ff-head);color:var(--ink);letter-spacing:-.02em;line-
     if (p) { $('phoneErr').textContent = p; $('w-phone').classList.add('bad'); }
   });
   $('name').addEventListener('input', function () { $('w-name').classList.remove('bad'); });
-  clinic.addEventListener('change', function () { $('w-clinic').classList.remove('bad'); });
+  loc.addEventListener('input', function () { $('w-loc').classList.remove('bad'); });
   $('consent').addEventListener('change', function () { $('w-consent').classList.remove('bad'); });
 
   var busy = false;
@@ -1123,18 +1115,18 @@ h1,h2,h3{font-family:var(--ff-head);color:var(--ink);letter-spacing:-.02em;line-
     $('formErr').classList.remove('show');
     var name = $('name').value.trim().replace(/\s+/g, ' '), mob = cleanPhone(phone.value), pp = phoneProblem(mob);
     if (pp) $('phoneErr').textContent = mob ? pp : 'Enter your 10-digit mobile number.';
-    var checks = [[$('w-name'), name.length >= 2 && /[a-zA-Z\u0B80-\u0BFF]/.test(name)], [$('w-phone'), !pp], [$('w-clinic'), !!clinic.value], [$('w-consent'), $('consent').checked]], first = null;
+    var checks = [[$('w-name'), name.length >= 2 && /[a-zA-Z\u0B80-\u0BFF]/.test(name)], [$('w-phone'), !pp], [$('w-loc'), locOk(loc.value)], [$('w-consent'), $('consent').checked]], first = null;
     checks.forEach(function (c) { c[0].classList.toggle('bad', !c[1]); if (!c[1] && !first) first = c[0]; });
     if (first) { var f = first.querySelector('input,select'); if (f) f.focus(); return; }
-    var c = CLINICS.filter(function (x) { return x[0] === clinic.value; })[0];
+    var place = loc.value.trim().replace(/\s+/g, ' ').slice(0, 60);
     var waitlist = OFFER._left === 0;
-    var data = { action: 'lead', offer: 'New Year, New Me - Full Body LHR \u20B949,999', name: name, phone: mob, clinic: c[1] + ', ' + c[2], clinicKey: c[0], calltime: $('calltime').value,
+    var data = { action: 'lead', offer: 'New Year, New Me - Full Body LHR \u20B949,999', name: name, phone: mob, location: place, calltime: $('calltime').value,
       waitlist: waitlist, slotsShown: OFFER._left, page: location.href.split('#')[0], referrer: document.referrer, device: /Mobi/i.test(navigator.userAgent) ? 'Mobile' : 'Desktop', consent: true };
     for (var k in track) data[k] = track[k];
     busy = true; var btn = form.querySelector('.submit'); btn.disabled = true; $('btnLbl').textContent = 'Sending\u2026';
 
     function done(ref, repeat) {
-      var info = { ref: ref, name: name, clinicKey: c[0], waitlist: waitlist, repeat: !!repeat };
+      var info = { ref: ref, name: name, location: place, waitlist: waitlist, repeat: !!repeat };
       setBooked(info);
       busy = false; btn.disabled = false;
       if (repeat) {   // this mobile number booked before (maybe on another device): no second booking
@@ -1167,7 +1159,6 @@ h1,h2,h3{font-family:var(--ff-head);color:var(--ink);letter-spacing:-.02em;line-
 
   /* ---------- thank-you screen (same page) ---------- */
   function showThanks(info, isNew) {
-    var c = CLINICS.filter(function (x) { return x[0] === info.clinicKey; })[0];
     var first = String(info.name || '').split(' ')[0].replace(/[&<>"]/g, '').slice(0, 24);
     var hi = first ? 'Thank You, ' + first + '! ' : 'Thank You! ';
     if (info.waitlist) {
@@ -1178,15 +1169,9 @@ h1,h2,h3{font-family:var(--ff-head);color:var(--ink);letter-spacing:-.02em;line-
       $('tyLead').textContent = 'Our team will call you during clinic hours (10 AM to 8 PM) to confirm your slot. Slots are confirmed in the order requests are received.';
     }
     $('tyRef').textContent = info.ref || ''; $('tyRefWrap').hidden = !info.ref;
-    if (c) {
-      var d = c[4].replace(/\D/g, '').slice(-10), pretty = '+91 ' + d.slice(0, 5) + ' ' + d.slice(5);
-      $('tyClinic').textContent = 'Maynee ' + c[1] + ', ' + c[2];
-      $('clCity').textContent = c[2]; $('clName').textContent = 'Maynee ' + c[1]; $('clAddr').textContent = c[3];
-      $('tyCall').href = $('clCall').href = 'tel:' + c[4];
-      $('tyCallTxt').textContent = 'Call Maynee ' + c[1]; $('clCallTxt').textContent = 'Call ' + pretty;
-    }
+    $('tyClinic').textContent = info.location || 'We\u2019ll ask on the call';
     $('tyWa').href = 'https://wa.me/' + OFFER.WHATSAPP + '?text=' + encodeURIComponent('Hi Maynee, I just booked the New Year, New Me Full Body LHR offer.' +
-      (info.ref ? '\nReference: ' + info.ref : '') + (info.name ? '\nName: ' + info.name : '') + (c ? '\nClinic: ' + c[1] + ', ' + c[2] : '') + '\nPlease confirm my slot.');
+      (info.ref ? '\nReference: ' + info.ref : '') + (info.name ? '\nName: ' + info.name : '') + (info.location ? '\nLocation: ' + info.location : '') + '\nPlease confirm my slot.');
     $('main').hidden = true; $('thanks').hidden = false;
     document.title = 'Thank You | New Year, New Me Full Body LHR | Maynee';
     if (location.hash !== '#thank-you') { try { history.pushState({ ty: 1 }, '', '#thank-you'); } catch (e) {} }
@@ -1200,7 +1185,7 @@ h1,h2,h3{font-family:var(--ff-head);color:var(--ink);letter-spacing:-.02em;line-
     window.dataLayer.push({ event: 'thank_you_view', page_path: location.pathname + '#thank-you' });
     if (info.repeat || seen) return;
     try { if (window.fbq) fbq('track', 'Lead', { content_name: 'New Year New Me Full Body LHR', value: 49999, currency: 'INR' }, { eventID: info.ref }); } catch (e) {}
-    window.dataLayer.push({ event: 'generate_lead', offer: 'new_year_new_me_full_body_lhr', clinic: info.clinicKey, waitlist: !!info.waitlist, lead_ref: info.ref });
+    window.dataLayer.push({ event: 'generate_lead', offer: 'new_year_new_me_full_body_lhr', waitlist: !!info.waitlist, lead_ref: info.ref });
   }
   function jump(y) {   // instant scroll, ignoring the page's smooth scrolling
     var h = document.documentElement; h.style.scrollBehavior = 'auto'; void h.offsetHeight;
